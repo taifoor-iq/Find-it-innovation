@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102a43" />
+  <meta name="description" content="FindIt is a campus lost-and-found platform that helps students report, search and reclaim misplaced belongings." />
+  <title>FindIt — Lost something? Find it here.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> A smarter, safer way to reunite students with their belongings.</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FindIt home">
+      <span class="brand-mark">f<span>i</span></span>
+      <span>find<span class="brand-dot">it.</span><small>CAMPUS LOST & FOUND</small></span>
+    </a>
+    <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active" data-page="home">Home</a>
+      <a href="#lost" class="nav-link" data-page="lost">Lost items</a>
+      <a href="#found" class="nav-link" data-page="found">Found items</a>
+      <a href="#how-it-works" class="nav-link" data-page="how-it-works">How it works</a>
+      <a href="#my-reports" class="nav-link" data-page="my-reports">My reports</a>
+      <a href="#about" class="nav-link" data-page="about">About</a>
+    </nav>
+    <a class="header-cta" href="#report" data-page="report"><span>＋</span> Report an item</a>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="page active" id="page-home" data-page-section="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-icon">✦</span> YOUR CAMPUS, A LITTLE LESS CHAOTIC</div>
+          <h1>Lost something?<br><em>Find it here.</em></h1>
+          <p class="hero-lead">The campus lost-and-found hub that brings misplaced belongings and their owners back together — without the endless WhatsApp messages.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#lost" data-page="lost">Explore found items <span>↗</span></a>
+            <a class="btn btn-secondary" href="#report" data-page="report">Report an item</a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack"><span>U</span><span>M</span><span>A</span><span>+</span></div>
+            <div><strong id="heroRecovered">12</strong> items reunited <small>in our demo campus</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="floating-tag tag-top"><span class="tag-icon green">✓</span><span><b>Item matched!</b><small>Blue water bottle</small></span></div>
+          <div class="phone-mockup">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-top"><span class="mock-logo">find<span>it.</span></span><span class="mock-user">UF</span></div>
+              <div class="mock-greeting">Good morning, Umar 👋</div>
+              <div class="mock-search">⌕ &nbsp; Search your item...</div>
+              <div class="mock-section-title">Browse categories <small>See all</small></div>
+              <div class="mock-cats"><span>🎒<small>Bags</small></span><span>📱<small>Tech</small></span><span>🪪<small>Cards</small></span><span>📚<small>Books</small></span></div>
+              <div class="mock-section-title">Recently found <small>View all</small></div>
+              <div class="mock-item"><span class="mock-item-art art-blue">🎧</span><span><b>Wireless earbuds</b><small>Library · Today</small></span><i>↗</i></div>
+              <div class="mock-item"><span class="mock-item-art art-yellow">🔑</span><span><b>Keychain with keys</b><small>Cafeteria · Yesterday</small></span><i>↗</i></div>
+              <div class="mock-bottom"><span>⌂<small>Home</small></span><span>⌕<small>Search</small></span><span>＋<small>Report</small></span><span>♙<small>Profile</small></span></div>
+            </div>
+          </div>
+          <div class="floating-tag tag-bottom"><span class="tag-icon purple">⌕</span><span><b>Quick search</b><small>Find by name or place</small></span></div>
+          <div class="sparkle sparkle-a">✳</div><div class="sparkle sparkle-b">✦</div>
+        </div>
+      </section>
+
+      <section class="stats-strip">
+        <div><strong id="statTotal">24</strong><span>Items reported</span></div>
+        <div><strong id="statFound">16</strong><span>Items found</span></div>
+        <div><strong id="statRecovered">12</strong><span>Items reunited</span></div>
+        <div><strong>1</strong><span>Campus community</span></div>
+      </section>
+
+      <section class="section-block" id="quick-browse">
+        <div class="section-heading">
+          <div><span class="eyebrow">START LOOKING</span><h2>What are you <em>looking for?</em></h2><p>Browse recent reports or search for something specific.</p></div>
+          <a class="text-link" href="#lost" data-page="lost">View all items <span>↗</span></a>
+        </div>
+        <div class="category-grid">
+          <button class="category-card" data-category-jump="Electronics"><span class="category-icon lavender">📱</span><b>Electronics</b><small>Phones, chargers, earbuds</small><span class="category-arrow">↗</span></button>
+          <button class="category-card" data-category-jump="ID & Cards"><span class="category-icon peach">🪪</span><b>ID & cards</b><small>Student cards, wallets</small><span class="category-arrow">↗</span></button>
+          <button class="category-card" data-category-jump="Bags"><span class="category-icon mint">🎒</span><b>Bags</b><small>Backpacks, purses, pouches</small><span class="category-arrow">↗</span></button>
+          <button class="category-card" data-category-jump="Books & Notes"><span class="category-icon butter">📚</span><b>Books & notes</b><small>Textbooks, notebooks</small><span class="category-arrow">↗</span></button>
+          <button class="category-card" data-category-jump="Keys"><span class="category-icon sky">🔑</span><b>Keys</b><small>Keys and keychains</small><span class="category-arrow">↗</span></button>
+          <button class="category-card" data-category-jump="Other"><span class="category-icon rose">✳</span><b>Other items</b><small>Anything else misplaced</small><span class="category-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="section-block recent-section">
+        <div class="section-heading"><div><span class="eyebrow">FRESH ON CAMPUS</span><h2>Recently <em>reported</em></h2><p>New reports from your campus community.</p></div><div class="slider-controls"><button id="recentPrev" aria-label="Previous items">←</button><button id="recentNext" aria-label="Next items">→</button></div></div>
+        <div class="item-grid" id="homeRecent"></div>
+      </section>
+
+      <section class="cta-band">
+        <div><span class="eyebrow light">HELP SOMEONE FIND THEIR WAY BACK</span><h2>Found something?<br><em>Be someone's hero.</em></h2><p>A 30-second report could make someone's day.</p></div>
+        <a class="btn btn-white" href="#report" data-page="report">Report a found item <span>↗</span></a>
+        <div class="cta-decoration">✳</div>
+      </section>
+    </section>
+
+    <!-- LOST ITEMS -->
+    <section class="page" id="page-lost" data-page-section="lost">
+      <section class="page-banner"><div><span class="eyebrow">CAMPUS COMMUNITY</span><h1>Lost <em>items</em></h1><p>Something missing? Browse reports from students who are looking for their belongings.</p></div><a class="btn btn-primary" href="#report" data-page="report">＋ Report lost item</a></section>
+      <section class="listing-tools"><div class="search-box"><span>⌕</span><input id="lostSearch" type="search" placeholder="Search by item, keyword or location..." /></div><select id="lostCategory" aria-label="Filter by category"><option value="">All categories</option><option>Electronics</option><option>ID & Cards</option><option>Bags</option><option>Books & Notes</option><option>Keys</option><option>Clothing</option><option>Other</option></select><select id="lostSort" aria-label="Sort items"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></section>
+      <div class="results-line"><span id="lostCount">0 items</span><span>Showing community reports</span></div>
+      <div class="item-grid listing-grid" id="lostGrid"></div>
+      <div class="empty-state hidden" id="lostEmpty"><span>🔎</span><h3>No lost items found</h3><p>Try another search or category.</p><button class="btn btn-secondary" data-reset="lost">Clear filters</button></div>
+    </section>
+
+    <!-- FOUND ITEMS -->
+    <section class="page" id="page-found" data-page-section="found">
+      <section class="page-banner"><div><span class="eyebrow">GOOD THINGS HAPPEN HERE</span><h1>Found <em>items</em></h1><p>Take a look at things recently handed in or discovered around campus.</p></div><a class="btn btn-primary" href="#report" data-page="report">＋ Report found item</a></section>
+      <section class="listing-tools"><div class="search-box"><span>⌕</span><input id="foundSearch" type="search" placeholder="Search by item, keyword or location..." /></div><select id="foundCategory" aria-label="Filter by category"><option value="">All categories</option><option>Electronics</option><option>ID & Cards</option><option>Bags</option><option>Books & Notes</option><option>Keys</option><option>Clothing</option><option>Other</option></select><select id="foundSort" aria-label="Sort items"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></section>
+      <div class="results-line"><span id="foundCount">0 items</span><span>Help return an item to its owner</span></div>
+      <div class="item-grid listing-grid" id="foundGrid"></div>
+      <div class="empty-state hidden" id="foundEmpty"><span>🧭</span><h3>No found items match</h3><p>Try a different search or category.</p><button class="btn btn-secondary" data-reset="found">Clear filters</button></div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="page" id="page-how-it-works" data-page-section="how-it-works">
+      <section class="page-banner"><div><span class="eyebrow">SIMPLE BY DESIGN</span><h1>Three steps.<br><em>One less worry.</em></h1><p>FindIt makes reporting and reclaiming misplaced belongings clear, organized and safer.</p></div></section>
+      <section class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-illustration lavender">📝</div><h3>Report it</h3><p>Lost something? Submit its name, category, last-seen location and a few identifying details. Found something? Report where it is being kept.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-illustration mint">⌕</div><h3>Search & match</h3><p>Browse recent reports, search by keyword and narrow results by category. Relevant details help students identify a possible match.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-illustration peach">🤝</div><h3>Claim it safely</h3><p>Send a claim request with proof or a description only the owner would know. Arrange verification through the campus help desk.</p></article>
+      </section>
+      <section class="safety-note"><span class="safety-icon">🛡️</span><div><h3>Your safety comes first</h3><p>Never publish passwords, full ID numbers or sensitive personal details. In a real campus rollout, staff would verify ownership and coordinate handover before an item is marked recovered.</p></div></section>
+    </section>
+
+    <!-- REPORT -->
+    <section class="page" id="page-report" data-page-section="report">
+      <section class="page-banner compact-banner"><div><span class="eyebrow">MAKE A DIFFERENCE</span><h1>Report an <em>item</em></h1><p>Share a few details. Your campus community can help take it from here.</p></div></section>
+      <div class="form-layout">
+        <form id="reportForm" class="form-card">
+          <div class="form-card-head"><div><span class="eyebrow">NEW COMMUNITY REPORT</span><h2>Tell us about it</h2></div><span class="form-step">01 / 01</span></div>
+          <div class="form-row">
+            <label class="field-label">What are you reporting? <span>*</span><div class="choice-row"><label class="choice"><input type="radio" name="reportType" value="Lost" checked><span>🔍 &nbsp;I lost something</span></label><label class="choice"><input type="radio" name="reportType" value="Found"><span>🙌 &nbsp;I found something</span></label></div></label>
+          </div>
+          <div class="form-row two-col">
+            <label class="field-label">Item name <span>*</span><input name="itemName" required maxlength="55" placeholder="e.g. Black wireless earbuds"></label>
+            <label class="field-label">Category <span>*</span><select name="category" required><option value="">Choose a category</option><option>Electronics</option><option>ID & Cards</option><option>Bags</option><option>Books & Notes</option><option>Keys</option><option>Clothing</option><option>Other</option></select></label>
+          </div>
+          <div class="form-row two-col">
+            <label class="field-label">Location <span>*</span><input name="location" required maxlength="70" placeholder="e.g. Central Library, 2nd floor"></label>
+            <label class="field-label">Date <span>*</span><input name="date" type="date" required></label>
+          </div>
+          <div class="form-row"><label class="field-label">Description <span>*</span><textarea name="description" required maxlength="350" rows="4" placeholder="Add colour, brand, distinctive marks or other details..."></textarea><small class="field-hint">Avoid sharing private information such as full ID numbers.</small></label></div>
+          <div class="form-row two-col">
+            <label class="field-label">Your name <span>*</span><input name="reporter" required maxlength="45" placeholder="Your name"></label>
+            <label class="field-label">Contact email <span>*</span><input name="email" type="email" required placeholder="name@university.edu"></label>
+          </div>
+          <label class="check-line"><input type="checkbox" required> I confirm these details are accurate and agree to the campus safety guidelines.</label>
+          <button class="btn btn-primary btn-full" type="submit">Submit report <span>↗</span></button>
+          <p class="form-disclaimer">Demo note: this assignment prototype saves reports only in this browser using LocalStorage. No data is sent to a server.</p>
+        </form>
+        <aside class="form-aside"><div class="aside-art">✳</div><span class="eyebrow">A SMALL ACT, A BIG RELIEF</span><h3>Every report brings someone closer to their stuff.</h3><p>Clear details make it easier for the right person to recognize an item. Be specific, but keep sensitive information private.</p><div class="aside-stat"><strong>30 sec</strong><span>is all it takes to start a report</span></div><div class="aside-tip"><b>✦ Helpful tip</b><p>For valuable items, ask campus security or the student affairs office to verify ownership before handover.</p></div></aside>
+      </div>
+    </section>
+
+    <!-- MY REPORTS -->
+    <section class="page" id="page-my-reports" data-page-section="my-reports">
+      <section class="page-banner"><div><span class="eyebrow">YOUR ACTIVITY</span><h1>My <em>reports</em></h1><p>Keep track of the items you have reported in this browser.</p></div><a class="btn btn-primary" href="#report" data-page="report">＋ New report</a></section>
+      <div class="dashboard-metrics"><div class="metric-card"><span>YOUR REPORTS</span><strong id="myTotal">0</strong><small>All submitted reports</small></div><div class="metric-card"><span>LOST ITEMS</span><strong id="myLost">0</strong><small>Items you're looking for</small></div><div class="metric-card"><span>FOUND ITEMS</span><strong id="myFound">0</strong><small>Items you've found</small></div><div class="metric-card"><span>CLAIM REQUESTS</span><strong id="myClaims">0</strong><small>Requests submitted</small></div></div>
+      <div class="dashboard-panel"><div class="panel-heading"><div><h2>Your submitted reports</h2><p>Reports created on this device</p></div><button class="btn btn-small btn-secondary" id="exportReports">↓ Export CSV</button></div><div id="myReportsList" class="report-list"></div><div id="myReportsEmpty" class="empty-inline"><span>📋</span><b>No reports yet</b><p>Once you submit a report, it will appear here.</p><a class="text-link" href="#report" data-page="report">Create your first report ↗</a></div></div>
+      <div class="dashboard-panel"><div class="panel-heading"><div><h2>Your claim requests</h2><p>Requests you've sent for found items</p></div></div><div id="myClaimsList" class="report-list"></div><div id="myClaimsEmpty" class="empty-inline"><span>🤝</span><b>No claim requests yet</b><p>When you request an item, you'll see it here.</p></div></div>
+    </section>
+
+    <!-- ABOUT / INVESTOR PITCH -->
+    <section class="page" id="page-about" data-page-section="about">
+      <section class="page-banner"><div><span class="eyebrow">THE IDEA BEHIND FINDIT</span><h1>Less searching.<br><em>More finding.</em></h1><p>We believe a misplaced item should not turn into a campus-wide scavenger hunt.</p></div></section>
+      <section class="pitch-intro"><div><span class="eyebrow">THE PROBLEM</span><h2>Good things get lost<br>in the <em>noise.</em></h2></div><p>Students often rely on scattered group chats, notice boards and word of mouth to report lost belongings. Posts disappear, details are inconsistent and there is no central place to check for a match. FindIt brings those reports into one searchable campus hub.</p></section>
+      <section class="question-grid">
+        <article><span>01 / HOW?</span><h3>How might we make lost-item reporting easier?</h3><p>By giving every student one simple place to post, browse and search reports.</p></article>
+        <article><span>02 / WHY?</span><h3>Why do current methods fall short?</h3><p>Messages get buried in busy chats and paper notices are difficult to search or update.</p></article>
+        <article><span>03 / WHAT?</span><h3>What if every campus had a shared hub?</h3><p>A searchable, organized platform with clear item details and a guided claim process.</p></article>
+      </section>
+      <section class="three-i-section"><div class="section-heading"><div><span class="eyebrow">FROM INSIGHT TO ACTION</span><h2>The <em>3-I model</em></h2></div></div><div class="three-i-grid"><article><span class="i-letter">I</span><span class="eyebrow">01 / IDEA</span><h3>One campus hub</h3><p>A central digital lost-and-found directory where students can report missing items and search found-item listings.</p></article><article><span class="i-letter">II</span><span class="eyebrow">02 / IMPLEMENTATION</span><h3>Start simple, grow smart</h3><p>Launch a mobile-friendly web app, partner with student affairs and campus security, and introduce verified handover workflows.</p></article><article><span class="i-letter">III</span><span class="eyebrow">03 / IMPACT</span><h3>Less time wasted</h3><p>Target a 30% reduction in the average time students spend locating a lost item, measured through a pilot survey against the campus baseline.</p><small class="impact-note">Proposed pilot target — not a measured result.</small></article></div></section>
+      <section class="innovation-section"><div class="section-heading"><div><span class="eyebrow">WHERE DOES IT FIT?</span><h2>Our type of <em>innovation</em></h2><p>Explore the four recognized innovation types.</p></div></div>
+        <div class="innovation-tabs" role="tablist" aria-label="Innovation types"><button class="innovation-tab active" data-innovation="incremental" role="tab" aria-selected="true">Incremental</button><button class="innovation-tab" data-innovation="radical" role="tab" aria-selected="false">Radical</button><button class="innovation-tab" data-innovation="disruptive" role="tab" aria-selected="false">Disruptive</button><button class="innovation-tab" data-innovation="architectural" role="tab" aria-selected="false">Architectural</button></div>
+        <div class="innovation-detail" id="innovationDetail"><div class="innovation-icon">⌘</div><div><span class="eyebrow">OUR CLASSIFICATION</span><h3>Architectural innovation <span class="selected-pill">OUR IDEA</span></h3><p>FindIt takes familiar components — item reports, searchable listings and claim requests — and connects them in a new way for a specific campus community. It reorganizes an existing process into one coordinated service rather than inventing entirely new technology.</p></div></div>
+      </section>
+      <section class="founder-section"><div class="founder-avatar">UF</div><div><span class="eyebrow">MEET THE FOUNDING TEAM</span><h2>Built around a <em>student problem.</em></h2><p>We act as <strong>entrepreneurs</strong>: we identified an everyday campus problem, developed an independent solution concept and are taking responsibility for testing its value with students and university partners.</p><div class="founder-tags"><span>Problem solvers</span><span>Student-led</span><span>Community first</span></div></div></section>
+      <section class="revenue-section"><div class="section-heading"><div><span class="eyebrow">A SUSTAINABLE MODEL</span><h2>How FindIt <em>earns</em></h2><p>Students use the basic platform for free. Institutions pay for organized campus-wide management.</p></div></div><div class="revenue-flow"><div class="revenue-node"><span>🏫</span><b>University</b><small>Institutional customer</small></div><div class="flow-arrow">→</div><div class="revenue-node featured-node"><span>✳</span><b>FindIt platform</b><small>Verified campus service</small></div><div class="flow-arrow">→</div><div class="revenue-node"><span>📊</span><b>Admin tools</b><small>Reports, moderation, insights</small></div></div><div class="revenue-streams"><div><b>01</b><span><strong>Campus subscription</strong><small>Annual or semester-based access for university administrators.</small></span></div><div><b>02</b><span><strong>Premium management tools</strong><small>Optional analytics, multi-campus controls and custom branding.</small></span></div><div><b>03</b><span><strong>Setup & onboarding</strong><small>One-time configuration and staff training for institutions.</small></span></div></div></section>
+      <section class="waitlist-section"><div><span class="eyebrow light">BRING FINDIT TO YOUR CAMPUS</span><h2>Be first in line<br>to <em>find out.</em></h2><p>Join the interest list and help us shape a better campus lost-and-found experience.</p><div class="waitlist-count"><strong id="waitlistCount">0</strong><span>people interested in the demo</span></div></div><form id="waitlistForm" class="waitlist-form"><label>Your name<input name="name" required maxlength="50" placeholder="e.g. Ayesha Khan"></label><label>University email<input name="email" required type="email" placeholder="you@university.edu"></label><label>Your role<select name="role" required><option value="">Select your role</option><option>Student</option><option>Faculty</option><option>University staff</option><option>Other</option></select></label><button class="btn btn-white btn-full" type="submit">Join the waitlist ↗</button><small>Demo form: entries are stored locally in this browser only.</small><p class="form-message" id="waitlistMessage" aria-live="polite"></p></form></section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home" data-page="home"><span class="brand-mark">f<span>i</span></span><span>find<span class="brand-dot">it.</span><small>CAMPUS LOST & FOUND</small></span></a><p>Making campus a little less chaotic, one found item at a time.</p><div class="footer-links"><a href="#how-it-works" data-page="how-it-works">How it works</a><a href="#about" data-page="about">Our idea</a><a href="#report" data-page="report">Report an item</a></div><small>© 2026 FindIt · Student innovation prototype</small></footer>
+
+  <!-- ITEM DETAIL / CLAIM MODAL -->
+  <div class="modal-backdrop hidden" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
